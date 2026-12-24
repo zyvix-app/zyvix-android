@@ -8,6 +8,18 @@ Eigenständiges Android-Projekt für native Netzwerkdiagnose. Java und Android V
 
 [Alle Releases und Versionshinweise](https://github.com/zyvix-app/zyvix-android/releases) · Android 8 oder neuer.
 
+## App-Vorschau
+
+![ZYVIX Android – Aurora-Produktvisualisierung](docs/images/zyvix-android-aurora-v121.webp)
+
+*KI-gestützte Produktvisualisierung und nachgezeichnete Designvorschauen aus Version 1.2.1 Beta. Messwerte und lokale Adressen sind Beispiele; keine tatsächlichen Handy-Screenshots.*
+
+| Netzwerk | Analyse-Tools | Speedtest | Gerätesuche |
+| --- | --- | --- | --- |
+| [![Netzwerkübersicht](docs/images/zyvix-android-home-v121.png)](docs/images/zyvix-android-home-v121.png) | [![Analyse-Tools](docs/images/zyvix-android-tools-v121.png)](docs/images/zyvix-android-tools-v121.png) | [![Speedtest](docs/images/zyvix-android-speed-v121.png)](docs/images/zyvix-android-speed-v121.png) | [![Gerätesuche](docs/images/zyvix-android-devices-v121.png)](docs/images/zyvix-android-devices-v121.png) |
+
+[App-Seite auf zyvix.net](https://zyvix.net/android)
+
 ## Lizenz
 
 GPL-3.0-only. Der unveränderte vollständige Lizenztext befindet sich in `LICENSE` und in der App unter Mehr. Hinweise zu Urheber- und Markenrechten: `NOTICE.md`. Öffentlicher Projektquellcode: https://github.com/zyvix-app/zyvix-android.
