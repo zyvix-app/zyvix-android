@@ -1,0 +1,1 @@
+Adaptive speed test with median throughput, TCP latency, jitter, sample ranges and real progress.

@@ -1,0 +1,10 @@
+ZYVIX ist eine native Android-App zur Diagnose deiner Internet- und WLAN-Verbindung.
+
+• WLAN-Status, Signalstärke, Frequenz und Kanal
+• Lokale IP-Adressen, Router und DNS-Server
+• DNS-Auflösung und TCP-Verbindungszeiten
+• TLS-Zertifikats- und Sicherheitsheader-Prüfung
+• Optionaler Download- und Uploadtest
+• Lokale IP-Gerätesuche mit mDNS/DNS-SD
+
+Die App benötigt kein ZYVIX-Konto, enthält keine Werbung oder Tracking-SDKs und speichert keine Scan-Historie. Online-Prüfungen werden nur durch deine Aktion gestartet. Beim optionalen Speedtest kann ein kompatibler Testserver selbst ausgewählt werden. Dieser erhält deine IP-Adresse; der Test überträgt bis zu ca. 65 MB plus Protokolloverhead. Die Gerätesuche prüft nur einen begrenzten lokalen WLAN-Bereich und angekündigte Dienste; nicht alle Geräte antworten. Diagnoseergebnisse sind keine Garantie für Sicherheit.

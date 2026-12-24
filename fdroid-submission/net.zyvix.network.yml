@@ -1,0 +1,28 @@
+# Draft for F-Droid maintainers; confirm public repo URL, release tag/build and inclusion timing before submitting.
+Categories:
+  - Connectivity
+  - Internet
+License: GPL-3.0-only
+AuthorName: ZYVIX
+AuthorEmail: info@zyvix.net
+WebSite: https://zyvix.net
+SourceCode: https://github.com/zyvix-app/zyvix-android
+IssueTracker: https://github.com/zyvix-app/zyvix-android/issues
+
+AutoName: ZYVIX
+
+RepoType: git
+Repo: https://github.com/zyvix-app/zyvix-android.git
+
+Builds:
+  - versionName: 1.2.1-beta
+    versionCode: 5
+    commit: v1.2.1-beta
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: None
+UpdateCheckMode: Tags
+CurrentVersion: 1.2.1-beta
+CurrentVersionCode: 5

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The system clips splash icons to a central circle. Keep the complete eye mark inside that area. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="288dp" android:height="288dp" android:drawable="@android:color/black"/>
+    <item android:width="184dp" android:height="184dp" android:gravity="center" android:drawable="@drawable/zyvix_logo"/>
+</layer-list>

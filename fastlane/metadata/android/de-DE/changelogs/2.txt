@@ -1,0 +1,1 @@
+Neuer App-Name ZYVIX, neuer Startbildschirm, alternative Speedtest-Server, lokale IP-Gerätesuche und mDNS-Details.

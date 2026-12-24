@@ -1,0 +1,1 @@
+Initial beta: Wi-Fi overview, DNS, TCP latency, TLS, HTTP headers, speed test and local service discovery.

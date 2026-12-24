@@ -1,0 +1,1 @@
+Optimierter Speedtest mit adaptiven Messintervallen, Medianwerten, TCP-Latenz, Jitter, Messspanne und tatsächlichem Fortschritt.

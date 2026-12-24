@@ -1,0 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 ZYVIX contributors
+plugins {
+    id 'com.android.application' version '8.12.2' apply false
+}

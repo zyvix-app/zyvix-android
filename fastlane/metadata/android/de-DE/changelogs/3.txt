@@ -1,0 +1,1 @@
+Frankfurt als getesteter Standard-Speedtestserver; London als Alternative.

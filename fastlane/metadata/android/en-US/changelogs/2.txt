@@ -1,0 +1,1 @@
+New ZYVIX name and launch screen, alternative speed-test servers, local IP device discovery and mDNS details.

@@ -1,0 +1,10 @@
+ZYVIX is a native Android app for diagnosing your network connection.
+
+• Wi-Fi status, estimated signal strength, frequency and channel
+• Local IP addresses, gateway and DNS servers
+• DNS lookup and TCP connection timing
+• TLS certificate and security header checks
+• Optional download and upload throughput test
+• Local IP device discovery and mDNS/DNS-SD
+
+No ZYVIX account, ads, tracking SDKs or stored scan history. Online checks run only when requested. A compatible HTTPS server can be selected for the optional speed test. It receives your IP address and up to approximately 65 MB of test data plus protocol overhead. Local discovery is bounded to one private IPv4 subnet plus advertised on-link services; non-responding devices may be missed. Diagnostics are not a guarantee of security. The application interface is currently in German.

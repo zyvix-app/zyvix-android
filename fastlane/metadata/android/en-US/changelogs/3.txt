@@ -1,0 +1,1 @@
+Frankfurt as verified default speed server; London as an alternative.

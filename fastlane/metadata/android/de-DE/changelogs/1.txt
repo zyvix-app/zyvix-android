@@ -1,0 +1,1 @@
+Erste Beta: WLAN-Übersicht, DNS, TCP-Latenz, TLS, HTTP-Header, Speedtest und lokale Dienstesuche.

@@ -1,0 +1,1 @@
+Full logo on launch, expanded device information (advertised names, type hints, models and vendors), additional security checks.
